@@ -353,6 +353,19 @@ footer {
     .booking-grid {
         grid-template-columns: repeat(2, 1fr);
     }
+
+    .booking-card {
+        display: grid;
+        grid-row: span 5;
+        grid-template-rows: subgrid;
+        row-gap: 0;
+    }
+
+    .booking-card .btn {
+        margin-top: 0;
+        justify-self: center;
+        align-self: center;
+    }
 }
 
 @media (min-width: 768px) {
